@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<!-- Machine-drafted translation, aligned with the official RimWorld wording for key terms but not reviewed by a native speaker.
+     Corrections are welcome: https://github.com/tk421storm/ragdoll -->
+<LanguageData>
+	<TKSDebugPrint>Afficher les informations de débogage</TKSDebugPrint>
+	<TKSRagdollAdjust>Ajuster la projection</TKSRagdollAdjust>
+	<TKSRagdollAdjustToolTip>Toutes les projections sont ajustées par ce facteur (1 par défaut).</TKSRagdollAdjustToolTip>
+	<TKSRagdollMinStun>Étourdissement minimum (ticks)</TKSRagdollMinStun>
+	<TKSRagdollName>Ragdoll Physics</TKSRagdollName>
+	<TKSRagdollMinStunDescrip>Ajoute x ticks d'étourdissement quand un pion atterrit après une projection (par défaut, les pions ne sont étourdis que s'ils percutent quelque chose pendant la projection)</TKSRagdollMinStunDescrip>
+	<TKSRagdollMass>La masse influe sur la distance de projection</TKSRagdollMass>
+	<TKSRagdollUseJump>Utiliser le vol de saut vanilla pour les projections</TKSRagdollUseJump>
+	<TKSRagdollUseJumpToolTip>Les pions, objets et cadavres projetés volent en arc avec une ombre, comme lors des sauts du jeu de base, au lieu du mouvement propre à Ragdoll (interpolation, par défaut).\n\nPar rapport à l'interpolation :\n- En l'air, ils ne peuvent pas être visés ni touchés à nouveau.\n- Une seconde explosion ne s'ajoute pas à une projection déjà en cours.\n- Ils volent directement jusqu'à leur point d'atterrissage, au-dessus des cases intermédiaires au lieu de les traverser.</TKSRagdollUseJumpToolTip>
+</LanguageData>

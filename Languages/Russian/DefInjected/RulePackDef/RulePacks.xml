@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<!-- Machine-drafted translation, aligned with the official RimWorld wording for key terms but not reviewed by a native speaker.
+     Corrections are welcome: https://github.com/tk421storm/ragdoll -->
+<LanguageData>
+	<Event_Tossed_Explosion.rulePack.rulesStrings>
+		<li>r_logentry->[SUBJECT_definite] [tossed] от взрыва.</li>
+		<li>r_logentry->[SUBJECT_definite] [tossed] от взрыва ([INITIATOR_definite]).</li>
+		<li>tossed(p=3)->отлетает</li>
+		<li>tossed->взлетает в воздух</li>
+	</Event_Tossed_Explosion.rulePack.rulesStrings>
+	<Event_Tossed_Bullet.rulePack.rulesStrings>
+		<li>r_logentry->[SUBJECT_definite] [tossed] от удара пули.</li>
+		<li>r_logentry->[SUBJECT_definite] [tossed] от пули ([INITIATOR_definite]).</li>
+		<li>tossed->отлетает</li>
+		<li>tossed->отлетает назад</li>
+	</Event_Tossed_Bullet.rulePack.rulesStrings>
+	<Event_Tossed_Impact.rulePack.rulesStrings>
+		<li>r_logentry->[RECIPIENT_definite] врезается в препятствие: [EDIFICE_definite].</li>
+		<li>r_logentry->[RECIPIENT_definite] с размаху бьётся о препятствие: [EDIFICE_definite].</li>
+	</Event_Tossed_Impact.rulePack.rulesStrings>
+	<Event_Tossed_Melee.rulePack.rulesStrings>
+		<li>r_logentry->[SUBJECT_definite] [tossed] от удара.</li>
+		<li>r_logentry->[SUBJECT_definite] [tossed] от удара ([INITIATOR_definite]).</li>
+		<li>tossed->отлетает</li>
+		<li>tossed->отлетает назад</li>
+	</Event_Tossed_Melee.rulePack.rulesStrings>
+</LanguageData>

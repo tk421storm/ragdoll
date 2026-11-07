@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<!-- Machine-drafted translation, aligned with the official RimWorld wording for key terms but not reviewed by a native speaker.
+     Corrections are welcome: https://github.com/tk421storm/ragdoll -->
+<LanguageData>
+	<Event_Tossed_Explosion.rulePack.rulesStrings>
+		<li>r_logentry->[SUBJECT_definite] a volé sous le souffle de l'explosion.</li>
+		<li>r_logentry->[INITIATOR_definite] a [tossed] [SUBJECT_definite] avec une explosion.</li>
+		<li>tossed(p=3)->projeté</li>
+		<li>tossed->soufflé</li>
+		<li>tossed->éjecté</li>
+	</Event_Tossed_Explosion.rulePack.rulesStrings>
+	<Event_Tossed_Bullet.rulePack.rulesStrings>
+		<li>r_logentry->[SUBJECT_definite] a volé sous l'impact de la balle.</li>
+		<li>r_logentry->[INITIATOR_definite] a [tossed] [SUBJECT_definite] d'une balle.</li>
+		<li>tossed->projeté</li>
+		<li>tossed->repoussé</li>
+	</Event_Tossed_Bullet.rulePack.rulesStrings>
+	<Event_Tossed_Impact.rulePack.rulesStrings>
+		<li>r_logentry->[RECIPIENT_definite] a percuté [EDIFICE_definite].</li>
+		<li>r_logentry->[RECIPIENT_definite] a heurté [EDIFICE_definite] de plein fouet.</li>
+	</Event_Tossed_Impact.rulePack.rulesStrings>
+	<Event_Tossed_Melee.rulePack.rulesStrings>
+		<li>r_logentry->[SUBJECT_definite] a volé sous le coup.</li>
+		<li>r_logentry->[INITIATOR_definite] a [tossed] [SUBJECT_definite].</li>
+		<li>tossed->projeté</li>
+		<li>tossed->repoussé</li>
+	</Event_Tossed_Melee.rulePack.rulesStrings>
+</LanguageData>

@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<!-- Machine-drafted translation, aligned with the official RimWorld wording for key terms but not reviewed by a native speaker.
+     Corrections are welcome: https://github.com/tk421storm/ragdoll -->
+<LanguageData>
+	<TKSDebugPrint>Mostrar información de depuración</TKSDebugPrint>
+	<TKSRagdollAdjust>Ajustar lanzamiento</TKSRagdollAdjust>
+	<TKSRagdollAdjustToolTip>Todos los lanzamientos se ajustan con este factor (1 por defecto).</TKSRagdollAdjustToolTip>
+	<TKSRagdollMinStun>Aturdimiento mínimo (ticks)</TKSRagdollMinStun>
+	<TKSRagdollName>Ragdoll Physics</TKSRagdollName>
+	<TKSRagdollMinStunDescrip>Añade x ticks de aturdimiento cuando un peón aterriza tras un lanzamiento (por defecto, los peones solo quedan aturdidos si chocan con algo durante el lanzamiento)</TKSRagdollMinStunDescrip>
+	<TKSRagdollMass>La masa afecta a la distancia del lanzamiento</TKSRagdollMass>
+	<TKSRagdollUseJump>Usar el vuelo de salto vanilla para los lanzamientos</TKSRagdollUseJump>
+	<TKSRagdollUseJumpToolTip>Los peones, objetos y cadáveres lanzados vuelan en arco con sombra, como en los saltos del juego base, en lugar del movimiento propio de Ragdoll (interpolación, por defecto).\n\nEn comparación con la interpolación:\n- En el aire no se les puede disparar ni volver a golpear.\n- Una segunda explosión no se suma a un lanzamiento que ya está en el aire.\n- Vuelan directos al punto de aterrizaje, por encima de las casillas intermedias en lugar de a través de ellas.</TKSRagdollUseJumpToolTip>
+</LanguageData>

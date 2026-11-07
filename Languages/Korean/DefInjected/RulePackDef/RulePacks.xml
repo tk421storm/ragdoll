@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<!-- Machine-drafted translation, aligned with the official RimWorld wording for key terms but not reviewed by a native speaker.
+     Corrections are welcome: https://github.com/tk421storm/ragdoll -->
+<LanguageData>
+	<Event_Tossed_Explosion.rulePack.rulesStrings>
+		<li>r_logentry->[SUBJECT_definite](이)가 폭발에 [tossed].</li>
+		<li>r_logentry->[SUBJECT_definite](이)가 [INITIATOR_definite]의 폭발에 [tossed].</li>
+		<li>tossed(p=3)->날아갔습니다</li>
+		<li>tossed->튕겨 나갔습니다</li>
+	</Event_Tossed_Explosion.rulePack.rulesStrings>
+	<Event_Tossed_Bullet.rulePack.rulesStrings>
+		<li>r_logentry->[SUBJECT_definite](이)가 총알의 충격에 [tossed].</li>
+		<li>r_logentry->[SUBJECT_definite](이)가 [INITIATOR_definite]의 총알에 [tossed].</li>
+		<li>tossed->튕겨 나갔습니다</li>
+		<li>tossed->밀려났습니다</li>
+	</Event_Tossed_Bullet.rulePack.rulesStrings>
+	<Event_Tossed_Impact.rulePack.rulesStrings>
+		<li>r_logentry->[RECIPIENT_definite](이)가 날아가 [EDIFICE_definite]에 부딪혔습니다.</li>
+		<li>r_logentry->[RECIPIENT_definite](이)가 [EDIFICE_definite]에 세게 부딪혔습니다.</li>
+	</Event_Tossed_Impact.rulePack.rulesStrings>
+	<Event_Tossed_Melee.rulePack.rulesStrings>
+		<li>r_logentry->[SUBJECT_definite](이)가 [tossed].</li>
+		<li>r_logentry->[SUBJECT_definite](이)가 [INITIATOR_definite]의 공격에 [tossed].</li>
+		<li>tossed->튕겨 나갔습니다</li>
+		<li>tossed->밀려났습니다</li>
+	</Event_Tossed_Melee.rulePack.rulesStrings>
+</LanguageData>

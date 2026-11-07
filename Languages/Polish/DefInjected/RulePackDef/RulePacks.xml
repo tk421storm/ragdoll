@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<!-- Machine-drafted translation, aligned with the official RimWorld wording for key terms but not reviewed by a native speaker.
+     Corrections are welcome: https://github.com/tk421storm/ragdoll -->
+<LanguageData>
+	<Event_Tossed_Explosion.rulePack.rulesStrings>
+		<li>r_logentry->[SUBJECT_definite] [tossed] od eksplozji.</li>
+		<li>r_logentry->[SUBJECT_definite] [tossed] od eksplozji ([INITIATOR_definite]).</li>
+		<li>tossed(p=3)->leci w powietrze</li>
+		<li>tossed->odlatuje</li>
+	</Event_Tossed_Explosion.rulePack.rulesStrings>
+	<Event_Tossed_Bullet.rulePack.rulesStrings>
+		<li>r_logentry->[SUBJECT_definite] [tossed] od siły uderzenia pocisku.</li>
+		<li>r_logentry->[SUBJECT_definite] [tossed] od pocisku ([INITIATOR_definite]).</li>
+		<li>tossed->odlatuje</li>
+		<li>tossed->leci do tyłu</li>
+	</Event_Tossed_Bullet.rulePack.rulesStrings>
+	<Event_Tossed_Impact.rulePack.rulesStrings>
+		<li>r_logentry->[RECIPIENT_definite] uderza o przeszkodę: [EDIFICE_definite].</li>
+		<li>r_logentry->[RECIPIENT_definite] z impetem wpada na przeszkodę: [EDIFICE_definite].</li>
+	</Event_Tossed_Impact.rulePack.rulesStrings>
+	<Event_Tossed_Melee.rulePack.rulesStrings>
+		<li>r_logentry->[SUBJECT_definite] [tossed] od ciosu.</li>
+		<li>r_logentry->[SUBJECT_definite] [tossed] od ciosu ([INITIATOR_definite]).</li>
+		<li>tossed->odlatuje</li>
+		<li>tossed->leci do tyłu</li>
+	</Event_Tossed_Melee.rulePack.rulesStrings>
+</LanguageData>

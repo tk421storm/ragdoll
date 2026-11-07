@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<!-- Machine-drafted translation, aligned with the official RimWorld wording for key terms but not reviewed by a native speaker.
+     Corrections are welcome: https://github.com/tk421storm/ragdoll -->
+<LanguageData>
+	<Event_Tossed_Explosion.rulePack.rulesStrings>
+		<li>r_logentry->[SUBJECT_definite]被爆炸[tossed]。</li>
+		<li>r_logentry->[SUBJECT_definite]被[INITIATOR_definite]引发的爆炸[tossed]。</li>
+		<li>tossed(p=3)->抛飞</li>
+		<li>tossed->炸飞</li>
+		<li>tossed->掀飞</li>
+	</Event_Tossed_Explosion.rulePack.rulesStrings>
+	<Event_Tossed_Bullet.rulePack.rulesStrings>
+		<li>r_logentry->[SUBJECT_definite]被子弹的冲击力[tossed]。</li>
+		<li>r_logentry->[SUBJECT_definite]被[INITIATOR_definite]的子弹[tossed]。</li>
+		<li>tossed->击飞</li>
+		<li>tossed->击退</li>
+	</Event_Tossed_Bullet.rulePack.rulesStrings>
+	<Event_Tossed_Impact.rulePack.rulesStrings>
+		<li>r_logentry->[RECIPIENT_definite]被抛飞，撞在了[EDIFICE_definite]上。</li>
+		<li>r_logentry->[RECIPIENT_definite]狠狠撞上了[EDIFICE_definite]。</li>
+	</Event_Tossed_Impact.rulePack.rulesStrings>
+	<Event_Tossed_Melee.rulePack.rulesStrings>
+		<li>r_logentry->[SUBJECT_definite]被[tossed]。</li>
+		<li>r_logentry->[SUBJECT_definite]被[INITIATOR_definite][tossed]。</li>
+		<li>tossed->击飞</li>
+		<li>tossed->打飞</li>
+		<li>tossed->击退</li>
+	</Event_Tossed_Melee.rulePack.rulesStrings>
+</LanguageData>

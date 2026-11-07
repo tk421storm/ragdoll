@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<!-- Machine-drafted translation, aligned with the official RimWorld wording for key terms but not reviewed by a native speaker.
+     Corrections are welcome: https://github.com/tk421storm/ragdoll -->
+<LanguageData>
+	<Event_Tossed_Explosion.rulePack.rulesStrings>
+		<li>r_logentry->[SUBJECT_definite] wurde von der Explosion [tossed].</li>
+		<li>r_logentry->[SUBJECT_definite] wurde von einer Explosion [tossed] ([INITIATOR_definite]).</li>
+		<li>tossed(p=3)->weggeschleudert</li>
+		<li>tossed->fortgerissen</li>
+		<li>tossed->durch die Luft geworfen</li>
+	</Event_Tossed_Explosion.rulePack.rulesStrings>
+	<Event_Tossed_Bullet.rulePack.rulesStrings>
+		<li>r_logentry->[SUBJECT_definite] wurde von der Wucht der Kugel [tossed].</li>
+		<li>r_logentry->[SUBJECT_definite] wurde von einer Kugel [tossed] ([INITIATOR_definite]).</li>
+		<li>tossed->zurückgeworfen</li>
+		<li>tossed->weggeschleudert</li>
+	</Event_Tossed_Bullet.rulePack.rulesStrings>
+	<Event_Tossed_Impact.rulePack.rulesStrings>
+		<li>r_logentry->[RECIPIENT_definite] wurde gegen ein Hindernis geschleudert: [EDIFICE_definite].</li>
+		<li>r_logentry->[RECIPIENT_definite] prallte gegen ein Hindernis: [EDIFICE_definite].</li>
+	</Event_Tossed_Impact.rulePack.rulesStrings>
+	<Event_Tossed_Melee.rulePack.rulesStrings>
+		<li>r_logentry->[SUBJECT_definite] wurde [tossed].</li>
+		<li>r_logentry->[SUBJECT_definite] wurde von einem Schlag [tossed] ([INITIATOR_definite]).</li>
+		<li>tossed->weggeschleudert</li>
+		<li>tossed->zurückgeworfen</li>
+	</Event_Tossed_Melee.rulePack.rulesStrings>
+</LanguageData>

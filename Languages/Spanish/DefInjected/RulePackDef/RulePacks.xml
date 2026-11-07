@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<!-- Machine-drafted translation, aligned with the official RimWorld wording for key terms but not reviewed by a native speaker.
+     Corrections are welcome: https://github.com/tk421storm/ragdoll -->
+<LanguageData>
+	<Event_Tossed_Explosion.rulePack.rulesStrings>
+		<li>r_logentry->[SUBJECT_definite] [tossed] por la explosión.</li>
+		<li>r_logentry->[SUBJECT_definite] [tossed] por una explosión causada por [INITIATOR_definite].</li>
+		<li>tossed(p=3)->salió volando</li>
+		<li>tossed->voló por los aires</li>
+	</Event_Tossed_Explosion.rulePack.rulesStrings>
+	<Event_Tossed_Bullet.rulePack.rulesStrings>
+		<li>r_logentry->[SUBJECT_definite] [tossed] por el impacto de la bala.</li>
+		<li>r_logentry->[SUBJECT_definite] [tossed] por un disparo hecho por [INITIATOR_definite].</li>
+		<li>tossed->salió volando</li>
+		<li>tossed->retrocedió de golpe</li>
+	</Event_Tossed_Bullet.rulePack.rulesStrings>
+	<Event_Tossed_Impact.rulePack.rulesStrings>
+		<li>r_logentry->[RECIPIENT_definite] se estrelló contra [EDIFICE_definite].</li>
+		<li>r_logentry->[RECIPIENT_definite] chocó contra [EDIFICE_definite].</li>
+	</Event_Tossed_Impact.rulePack.rulesStrings>
+	<Event_Tossed_Melee.rulePack.rulesStrings>
+		<li>r_logentry->[SUBJECT_definite] [tossed] por el golpe.</li>
+		<li>r_logentry->[SUBJECT_definite] [tossed] tras un golpe dado por [INITIATOR_definite].</li>
+		<li>tossed->salió volando</li>
+		<li>tossed->retrocedió de golpe</li>
+	</Event_Tossed_Melee.rulePack.rulesStrings>
+</LanguageData>

@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<!-- Machine-drafted translation, aligned with the official RimWorld wording for key terms but not reviewed by a native speaker.
+     Corrections are welcome: https://github.com/tk421storm/ragdoll -->
+<LanguageData>
+	<TKSDebugPrint>Wypisuj informacje debugowania</TKSDebugPrint>
+	<TKSRagdollAdjust>Siła odrzutu</TKSRagdollAdjust>
+	<TKSRagdollAdjustToolTip>Wszystkie odrzuty są skalowane o ten mnożnik (domyślnie 1).</TKSRagdollAdjustToolTip>
+	<TKSRagdollMinStun>Minimalne ogłuszenie (ticki)</TKSRagdollMinStun>
+	<TKSRagdollName>Ragdoll Physics</TKSRagdollName>
+	<TKSRagdollMinStunDescrip>Dodaje x ticków ogłuszenia, gdy pionek ląduje po odrzucie (domyślnie pionki są ogłuszane tylko wtedy, gdy w trakcie odrzutu w coś uderzą)</TKSRagdollMinStunDescrip>
+	<TKSRagdollMass>Masa wpływa na odległość odrzutu</TKSRagdollMass>
+	<TKSRagdollUseJump>Używaj lotu skoku z gry podstawowej dla odrzutów</TKSRagdollUseJump>
+	<TKSRagdollUseJumpToolTip>Odrzucone pionki, przedmioty i zwłoki lecą łukiem z cieniem, jak przy skokach w grze podstawowej, zamiast własnego ruchu Ragdoll (tween, domyślnie).\n\nW porównaniu z tweenem:\n- W powietrzu nie można ich ostrzelać ani ponownie trafić.\n- Druga eksplozja nie dodaje się do odrzutu, który już trwa.\n- Lecą prosto do miejsca lądowania, nad polami pośrodku zamiast przez nie.</TKSRagdollUseJumpToolTip>
+</LanguageData>

@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<!-- Machine-drafted translation, aligned with the official RimWorld wording for key terms but not reviewed by a native speaker.
+     Corrections are welcome: https://github.com/tk421storm/ragdoll -->
+<LanguageData>
+	<TKSDebugPrint>Mostrar informações de depuração</TKSDebugPrint>
+	<TKSRagdollAdjust>Ajustar arremesso</TKSRagdollAdjust>
+	<TKSRagdollAdjustToolTip>Todos os arremessos serão ajustados por este fator (padrão 1).</TKSRagdollAdjustToolTip>
+	<TKSRagdollMinStun>Atordoamento mínimo (ticks)</TKSRagdollMinStun>
+	<TKSRagdollName>Ragdoll Physics</TKSRagdollName>
+	<TKSRagdollMinStunDescrip>Adiciona x ticks de atordoamento quando um peão aterrissa após um arremesso (por padrão, peões só ficam atordoados se colidirem com algo durante o arremesso)</TKSRagdollMinStunDescrip>
+	<TKSRagdollMass>A massa afeta a distância do arremesso</TKSRagdollMass>
+	<TKSRagdollUseJump>Usar o voo de salto vanilla nos arremessos</TKSRagdollUseJump>
+	<TKSRagdollUseJumpToolTip>Peões, itens e cadáveres arremessados voam em arco com sombra, como nos saltos do jogo base, em vez do movimento próprio do Ragdoll (interpolação, o padrão).\n\nComparado à interpolação:\n- No ar, não podem ser alvejados nem atingidos de novo.\n- Uma segunda explosão não se soma a um arremesso que já está no ar.\n- Voam direto até onde aterrissam, por cima das células no caminho em vez de através delas.</TKSRagdollUseJumpToolTip>
+</LanguageData>
