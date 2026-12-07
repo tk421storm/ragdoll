@@ -106,7 +106,7 @@ namespace TKS_Ragdoll
         public bool adjustByMass = true;
 
         //toss with vanilla's PawnFlyer (jump packs, fleshbeasts) instead of the tween. Not available on 1.4
-        public bool useJump = false;
+        public bool useJump = true;
 
         public override void ExposeData()
         {
@@ -114,7 +114,7 @@ namespace TKS_Ragdoll
             Scribe_Values.Look(ref adjust, "adjust");
             Scribe_Values.Look(ref minStun, "minStun");
             Scribe_Values.Look(ref adjustByMass, "adjustByMass");
-            Scribe_Values.Look(ref useJump, "useJump", false);
+            Scribe_Values.Look(ref useJump, "useJump", true);
 
             base.ExposeData();
         }
@@ -516,11 +516,6 @@ namespace TKS_Ragdoll
             if (thing != null && thing is Pawn)
             {
                 Pawn pawn = (Pawn)thing;
-                if (pawn.pather != null)
-                {
-                    pawn.pather.StopDead();
-                    //__instance.pather.StartPath(tossDest, PathEndMode.OnCell);
-                }
 
                 if (source != null)
                 {
@@ -596,11 +591,6 @@ namespace TKS_Ragdoll
             if (thing != null && thing is Pawn)
             {
                 Pawn pawn = (Pawn)thing;
-                if (pawn.pather != null)
-                {
-                    pawn.pather.StopDead();
-                    //__instance.pather.StartPath(tossDest, PathEndMode.OnCell);
-                }
 
                 if (source != null)
                 {
@@ -705,8 +695,6 @@ namespace TKS_Ragdoll
             if (thing is Pawn)
             {
                 Pawn pawn = (Pawn)thing;
-                pawn.pather.StopDead();
-                //__instance.pather.StartPath(tossDest, PathEndMode.OnCell);
 
                 Find.BattleLog.Add(new BattleLogEntry_Event(pawn, Defs.Event_Tossed_Explosion, explosion.instigator));
             }
@@ -775,7 +763,7 @@ namespace TKS_Ragdoll
             if (line[0]==line.Last())
             {
                 TKS_Ragdoll.DebugMessage(thing.ThingID + " cacnel toss as first point is same as last");
-                StopToss();
+                StopToss(moved: false);
                 return;
 
             }
@@ -814,6 +802,9 @@ namespace TKS_Ragdoll
             {
                 //try to stop them from what they're doing
                 Pawn pawn = (Pawn)thing;
+                //stopped here rather than when the toss is worked out: a toss too short to move them (a heavy pawn, a weak hit)
+                //must leave the pather alone, or their job waits forever for a path that was stopped (the pawn freezes)
+                pawn.pather?.StopDead();
 
                 if (pawn?.jobs?.curDriver != null && !pawn.Drafted)
                 {
@@ -978,7 +969,7 @@ namespace TKS_Ragdoll
             if (landing == 0)
             {
                 //blocked straight away - impact (if any) without moving
-                StopToss();
+                StopToss(moved: false);
                 return true;
             }
 
@@ -991,7 +982,7 @@ namespace TKS_Ragdoll
         }
 #endif
 
-        public void StopToss(bool dead=false, bool landedFromJump=false)
+        public void StopToss(bool dead=false, bool landedFromJump=false, bool moved=true)
         {
             this.tossing = false;
             this.tosserId = 0;
@@ -1091,12 +1082,13 @@ namespace TKS_Ragdoll
                 }
             }
 
-            //restart pather (?)
-            //not after a jump: the flyer has already restored the pawn's job, which set a new path - stopping the pather here leaves
-            //that job waiting forever for a pather that isn't moving (the pawn freezes). the respawn reset the pather anyway
-            if (pawn.pather != null && !landedFromJump)
+            //reset the pather after a tween moved them, and end the job they picked up during it - just stopping the pather leaves
+            //that job waiting forever for a path that isn't moving (the pawn freezes); vanilla teleports end the job the same way.
+            //not after a jump: the flyer has already restored the pawn's job, which set a new path, and the respawn reset the pather.
+            //not if they never moved: their job and path are untouched
+            if (pawn.pather != null && pawn.Spawned && moved && !landedFromJump)
             {
-                pawn.pather.Notify_Teleported_Int();
+                pawn.Notify_Teleported(endCurrentJob: true, resetTweenedPos: false);
             }
 
         }

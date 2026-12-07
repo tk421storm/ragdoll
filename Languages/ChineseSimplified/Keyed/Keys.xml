@@ -10,5 +10,5 @@
 	<TKSRagdollMinStunDescrip>小人在被抛飞后落地时额外眩晕 x 刻（默认情况下，只有在抛飞途中撞到东西的小人才会被眩晕）</TKSRagdollMinStunDescrip>
 	<TKSRagdollMass>质量影响抛飞距离</TKSRagdollMass>
 	<TKSRagdollUseJump>使用原版跳跃飞行来表现抛飞</TKSRagdollUseJump>
-	<TKSRagdollUseJumpToolTip>被抛飞的小人、物品和尸体会像原版跳跃那样带着影子沿弧线飞行，而不是使用 Ragdoll 自己的移动方式（补间，默认）。\n\n与补间相比：\n- 在空中时无法被射击或再次击中。\n- 第二次爆炸不会叠加到已经在空中的抛飞上。\n- 它们直接飞到落点，越过中间的格子，而不是穿过它们。</TKSRagdollUseJumpToolTip>
+	<TKSRagdollUseJumpToolTip>被抛飞的小人、物品和尸体会像原版跳跃那样带着影子沿弧线飞行，而不是使用 Ragdoll 自己的移动方式（补间）。\n\n与补间相比：\n- 在空中时无法被射击或再次击中。\n- 第二次爆炸不会叠加到已经在空中的抛飞上。\n- 它们直接飞到落点，越过中间的格子，而不是穿过它们。</TKSRagdollUseJumpToolTip>
 </LanguageData>

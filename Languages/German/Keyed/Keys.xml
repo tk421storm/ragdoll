@@ -10,5 +10,5 @@
 	<TKSRagdollMinStunDescrip>Fügt x Ticks Betäubung hinzu, wenn ein Pawn nach einem Wurf landet (standardmäßig werden Pawns nur betäubt, wenn sie während des Wurfs gegen etwas prallen)</TKSRagdollMinStunDescrip>
 	<TKSRagdollMass>Masse beeinflusst die Wurfweite</TKSRagdollMass>
 	<TKSRagdollUseJump>Vanilla-Sprungflug für Würfe verwenden</TKSRagdollUseJump>
-	<TKSRagdollUseJumpToolTip>Geschleuderte Pawns, Gegenstände und Leichen fliegen wie bei Sprüngen im Grundspiel in einem Bogen mit Schatten, statt mit Ragdolls eigener Bewegung (Tween, Standard).\n\nIm Vergleich zu Tween:\n- In der Luft können sie nicht beschossen oder erneut getroffen werden.\n- Eine zweite Explosion verstärkt keinen Wurf, der bereits in der Luft ist.\n- Sie fliegen direkt zu ihrem Landepunkt, über die Felder dazwischen hinweg statt durch sie hindurch.</TKSRagdollUseJumpToolTip>
+	<TKSRagdollUseJumpToolTip>Geschleuderte Pawns, Gegenstände und Leichen fliegen wie bei Sprüngen im Grundspiel in einem Bogen mit Schatten, statt mit Ragdolls eigener Bewegung (Tween).\n\nIm Vergleich zu Tween:\n- In der Luft können sie nicht beschossen oder erneut getroffen werden.\n- Eine zweite Explosion verstärkt keinen Wurf, der bereits in der Luft ist.\n- Sie fliegen direkt zu ihrem Landepunkt, über die Felder dazwischen hinweg statt durch sie hindurch.</TKSRagdollUseJumpToolTip>
 </LanguageData>
